@@ -75,7 +75,7 @@ export const places = [
     name: "Observation Garden",
     en: "04 / TIME & MOVEMENT",
     kind: "garden",
-    text: "Pause for a moment. These visual experiments look at things that are easy to overlook: the daylight left in a day, and the movement that connects places.",
+    text: "Pause for a moment. How much daylight is left? Could a longer ride mean breathing cleaner air?",
     projects: [
       {
         name: "Sunlight Ruler",
@@ -84,10 +84,10 @@ export const places = [
           "An interactive daylight prototype built around the current time, sunrise, sunset and remaining natural light, with city switching.",
       },
       {
-        name: "Mobility Flow Atlas",
-        repo: "mobility-flow-atlas",
+        name: "ExpoRide",
+        repo: "ExpoRide",
         description:
-          "An interactive view of transport and population flows, with a timeline, origin–destination lines and regional summaries.",
+          "Compare travel time and estimated air pollution exposure on simulated cycling routes for delivery riders in Hong Kong.",
       },
     ],
   },

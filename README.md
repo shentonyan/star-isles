@@ -17,7 +17,7 @@ Each stop has a theme. Press **E** near a sign to read project descriptions and 
 | Windward Harbor      | Welcome and the world itself | [Star Isles](https://github.com/shentonyan/star-isles)                                                                                                       |
 | Curiosity Library    | Research and ideas           | [Reverse-Engineer a Paper](https://github.com/shentonyan/reverse-engineer-a-paper), [Stable Matching Lab](https://github.com/shentonyan/stable-matching-lab) |
 | Playful Workshop     | Games and interaction        | [2048 × Jev](https://github.com/shentonyan/jev-2048) (fork), [3D Dice](https://github.com/shentonyan/dice6-3d)                                               |
-| Observation Garden   | Time and movement            | [Sunlight Ruler](https://github.com/shentonyan/sunlight-ruler), [Mobility Flow Atlas](https://github.com/shentonyan/mobility-flow-atlas)                     |
+| Observation Garden   | Time and movement            | [Sunlight Ruler](https://github.com/shentonyan/sunlight-ruler), [ExpoRide](https://github.com/shentonyan/ExpoRide)                                          |
 | Starlight Lighthouse | Trust and governance         | [PoL2 Agent Ballot](https://github.com/shentonyan/pol2-agent-ballot), [PoL2 Governance Compiler](https://github.com/shentonyan/pol2-governance-compiler)     |
 
 Descriptions were checked against repository READMEs and public descriptions. The collection includes research tools, experiments and prototypes. It does not claim validated real-world outcomes.
@@ -80,6 +80,8 @@ cargo test --manifest-path engine/Cargo.toml
 ```
 
 Node checks terrain bounds, slopes, collectible placement, saves and Rust/JavaScript parity. Rust checks continuity and boundaries. See [QA.md](QA.md) for browser verification.
+
+The offline tests also compare each stop’s project links with the table above. Run `node --test tests/projects.test.mjs` with `CHECK_PROJECT_LINKS=1` in your environment to check that each link returns HTTP 200 for a signed-out visitor. Redirects are flagged for review.
 
 ## Make it yours
 
